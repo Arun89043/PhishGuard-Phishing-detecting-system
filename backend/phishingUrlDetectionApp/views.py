@@ -14,11 +14,11 @@ from django.http import JsonResponse
 from .apps import *
 from .feature import featureExtraction
 from .reputation_check import check_url_reputation
-from .tasks import start_database_updater
+# from .tasks import start_database_updater
 from .email_analysis import analyze_email_headers, analyze_email_content
 
 # Start the database updater thread when Django starts
-start_database_updater()
+# start_database_updater()
 
 class Home(APIView):
      def get(self, request):
